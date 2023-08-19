@@ -1,1 +1,12 @@
+
+![1](https://github.com/PUJ-ICM-6805/FitSteps/assets/90013072/bf5c8969-ca9a-4053-a457-9255f9ac7800)
+![2](https://github.com/PUJ-ICM-6805/FitSteps/assets/90013072/da336b26-555e-421b-9d77-1ff395c72423)
+![3](https://github.com/PUJ-ICM-6805/FitSteps/assets/90013072/a1f7d8d2-8f3f-4723-8cf1-818d78378284)
+![4](https://github.com/PUJ-ICM-6805/FitSteps/assets/90013072/3427b1f6-ed59-4cc8-8d20-c0721156ac25)
+![5](https://github.com/PUJ-ICM-6805/FitSteps/assets/90013072/a41f9bd5-ab53-4d45-a304-b82d10651f55)
+![6](https://github.com/PUJ-ICM-6805/FitSteps/assets/90013072/ef3e3c00-d30b-4bcf-a042-729480ed22ae)
+![7](https://github.com/PUJ-ICM-6805/FitSteps/assets/90013072/7f20fb89-2a6a-4155-9214-ed6f7b166aec)
+![8](https://github.com/PUJ-ICM-6805/FitSteps/assets/90013072/333c0304-2369-4f72-a7a9-4dc14778f38d)
+![9](https://github.com/PUJ-ICM-6805/FitSteps/assets/90013072/caba4ffe-c3f4-4541-947b-4ab4563910cd)
+![10](https://github.com/PUJ-ICM-6805/FitSteps/assets/90013072/2f0b71ea-f002-4cd9-8151-e6dd31331a74)
 [Maroon Bold Martial Art Gym Presentation.pdf](https://github.com/PUJ-ICM-6805/FitSteps/files/12384527/Maroon.Bold.Martial.Art.Gym.Presentation.pdf)
