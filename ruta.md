@@ -1,0 +1,8 @@
+![1](https://github.com/PUJ-ICM-6805/FitSteps/assets/90013072/a3dd77c4-b7d2-477f-82ca-f9be4b7d6a67)
+![2](https://github.com/PUJ-ICM-6805/FitSteps/assets/90013072/c19eb41b-0532-4202-8e0a-1d527ac66ef0)
+![3](https://github.com/PUJ-ICM-6805/FitSteps/assets/90013072/67153aee-27dc-477e-a042-f520f57c93d7)
+![4](https://github.com/PUJ-ICM-6805/FitSteps/assets/90013072/2fea4048-6619-48af-b51c-308a69646705)
+![5](https://github.com/PUJ-ICM-6805/FitSteps/assets/90013072/0f1fd12e-400d-4bd2-b6df-a81582f846f9)
+![8](https://github.com/PUJ-ICM-6805/FitSteps/assets/90013072/708db806-a90e-4d9c-8a40-8b2fc41d2ac9)
+![9](https://github.com/PUJ-ICM-6805/FitSteps/assets/90013072/f571a769-5fc1-402a-b2f6-515bb3f88791)
+![10](https://github.com/PUJ-ICM-6805/FitSteps/assets/90013072/1bf34050-96ff-4f5b-aeac-b32ba450de93)
